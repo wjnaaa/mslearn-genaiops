@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"For a summer day hike on moderate terrain, think in terms of safety, comfort, and navigation. Here's a compact but complete checklist...",5,5,5,Very thorough and well-structured but lengthy (773 completion tokens)
+overnight-camping,"To prepare well for your first overnight camping trip, think in terms of planning, gear, skills, and safety...",5,5,5,Extremely comprehensive; excellent detail but verbose (1997 completion tokens)
+three-day-backpacking,"For a 3-day October mountain trip, think in layers: weather, route, gear, health, and emergency plans...",5,5,5,Excellent safety depth covering hypothermia, navigation, wildlife (1816 completion tokens)
+trail-difficulty,"To match a trail to your fitness level as a beginner, use a simple checklist before you go and a few early warning signals...",5,5,5,Clear progression plan and self-check signals; very detailed (1622 completion tokens)
+winter-hiking,"For winter hiking you need to upgrade both your gear and your safety habits compared with summer...",5,4,5,Solid seasonal comparison; some redundancy with general safety info (1052 completion tokens)
