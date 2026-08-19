@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"For a summer day hike on moderate terrain, essential gear includes...",5,5,5,Good quality but completion tokens increased 23% vs baseline
+overnight-camping,"For your first overnight camping trip, key preparation steps include...",5,5,5,Quality maintained; completion tokens decreased 27% vs baseline
+three-day-backpacking,"Critical safety considerations for October mountain backpacking include...",5,5,5,Quality maintained; minimal token change (-4%)
+trail-difficulty,"To assess trail difficulty for your fitness level as a beginner...",5,5,5,Quality maintained but completion tokens increased 11%
+winter-hiking,"Winter hiking requires additional gear and precautions compared to summer...",5,4,5,Quality good but completion tokens increased 57% - system prompt brevity did not translate to shorter answers
